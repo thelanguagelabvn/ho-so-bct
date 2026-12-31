@@ -1,0 +1,30 @@
+{
+  "chu_quan": {
+    "ten": "",
+    "giay_chung_nhan": { "so": "", "ngay_cap": "", "noi_cap": "" },
+    "tru_so": "",
+    "email": "",
+    "dien_thoai": ""
+  },
+  "dai_dien": { "ho_ten": "", "chuc_danh": "", "cccd": "", "dia_chi": "", "dien_thoai": "", "email": "" },
+  "phu_trach": "trung",
+  "website": { "dia_chi": "https://", "chu_ten_mien": "", "hosting": "", "logo": "" },
+  "ung_dung": [
+    { "ten": "", "he_dieu_hanh": "iOS", "link": "", "logo": "" },
+    { "ten": "", "he_dieu_hanh": "Android", "link": "", "logo": "" }
+  ],
+  "loai_hang": "",
+  "ngon_ngu": "Tiếng Việt",
+  "chinh_sach": {
+    "bao_mat": { "link": "", "tom_tat": [] },
+    "khieu_nai": { "link": "", "tom_tat": [] },
+    "gia": { "link": "", "tom_tat": [] },
+    "thanh_toan": { "link": "", "tom_tat": [] },
+    "dieu_kien": { "link": "", "tom_tat": [] },
+    "cung_cap_hoan_tien": { "link": "", "tom_tat": [] }
+  },
+  "trang_khac": { "chu_so_huu": "", "quyen_nghia_vu": "" },
+  "noi_dung_khac": [],
+  "ky": { "noi": "", "ngay": "", "chuc_danh": "" },
+  "in": { "vung": "main", "an": ["header", "footer", "nav"] }
+}

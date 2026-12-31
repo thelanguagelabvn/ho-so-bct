@@ -1,0 +1,8 @@
+# Hồ sơ thật chứa CCCD, chữ ký: không bao giờ đưa lên git
+ho-so/
+ho-so.json
+*.pdf
+*.docx
+*.png
+*.jpg
+__pycache__/

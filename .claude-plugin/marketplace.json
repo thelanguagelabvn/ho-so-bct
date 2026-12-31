@@ -1,0 +1,12 @@
+{
+  "name": "ho-so-bct",
+  "description": "Skill hồ sơ thông báo website với Bộ Công Thương",
+  "owner": { "name": "The Language Lab" },
+  "plugins": [
+    {
+      "name": "ho-so-bct",
+      "source": "./",
+      "description": "Kiểm tra web, soạn chính sách, làm tờ khai Mẫu số 01, xuất PDF, nộp và theo dõi hồ sơ trên online.gov.vn"
+    }
+  ]
+}
